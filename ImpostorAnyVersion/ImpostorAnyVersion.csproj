@@ -8,6 +8,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Impostor.Api" Version="1.10.4" />
+    <PackageReference Include="Impostor.Api" Version="1.10.10" />
   </ItemGroup>
 </Project>
