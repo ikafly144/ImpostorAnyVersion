@@ -27,7 +27,7 @@ jobs:
       run: dotnet build --no-restore --configuration Release
 
     - name: Upload Artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: ImpostorAnyVersion
         path: ImpostorAnyVersion/bin/Release/net8.0/ImpostorAnyVersion.dll
